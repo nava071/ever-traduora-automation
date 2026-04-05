@@ -5,25 +5,29 @@ Automated testing and integration for Traduora.
 ## Setup
 
 1. Install dependencies:
-   `ash
+   ```bash
    pip install -r requirements.txt
-   ``n
+   ```
+
 2. Configure environment:
-   `ash
+   ```bash
    copy .env.example .env
-   ``n
+   ```
+
 3. Install Playwright browsers:
-   `ash
+   ```bash
    playwright install
-   ``n
+   ```
+
 ## Project Structure
 
-- pages/ - Page Object Model files
-- 	ests/ - Test cases
-- utils/ - Utility functions
+- `pages/` - Page Object Model files
+- `tests/` - Test cases
+- `utils/` - Utility functions
 
 ## Running Tests
 
-`ash
+```bash
 pytest
-`
+```
+
