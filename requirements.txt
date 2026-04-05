@@ -1,0 +1,8 @@
+# Core dependencies
+playwright
+pytest
+pytest-playwright
+python-dotenv
+requests
+
+# Add project-specific dependencies below
