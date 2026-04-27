@@ -1,0 +1,27 @@
+No,Summary,Assignee,Priority,Reporter,Precondition Keys,Data,Action,Expected result,CTF_Start At
+TC-009,Signup Page UI Elements Verification,,Critical,,"1. Application is running
+2. User is not authenticated",,Navigate to the signup page,,
+TC-009,,,,,,,Verify Create an account heading is visible,,
+TC-009,,,,,,,Verify Name input field is visible,,
+TC-009,,,,,,,Verify Email Address input field is visible,,
+TC-009,,,,,,,Verify Password input field is visible,,
+TC-009,,,,,,,Verify Get started button is disabled by default,All signup page elements are visible and the Get started button is disabled until form is filled,
+TC-010,Signup Button Enabled State After Form Completion,,Medium,,"1. Application is running
+2. User is not authenticated",,Navigate to the signup page,,
+TC-010,,,,,,New User,Enter in the Name field,,
+TC-010,,,,,,newuser@example.com,Enter in the Email Address field,,
+TC-010,,,,,,Password123!,Enter in the Password field,,
+TC-010,,,,,,,Verify the Get started button is now enabled,The Get started button becomes enabled after all fields are filled,
+TC-011,Successful Signup Redirects to Projects Page,,Critical,,"1. Application is running
+2. User is not authenticated",,Generate a unique email for signup,,
+TC-011,,,,,,,Navigate to the signup page,,
+TC-011,,,,,,Test User,Enter in the Name field,,
+TC-011,,,,,,user_{uuid}@example.com,Enter unique email in the Email Address field,,
+TC-011,,,,,,Password123!,Enter in the Password field,,
+TC-011,,,,,,,Click the Get started button,,
+TC-011,,,,,,,Wait for redirect to projects page,,
+TC-011,,,,,,,Verify Projects heading is visible,User is redirected to /projects page and the Projects heading is visible,
+TC-012,Navigate to Signup from Login Page,,Medium,,"1. Application is running
+2. User is not authenticated",,Navigate to the login page,,
+TC-012,,,,,,,Click the Sign up link,,
+TC-012,,,,,,,Verify the URL changes to /signup,User is navigated to the signup page,

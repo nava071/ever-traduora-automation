@@ -1,0 +1,14 @@
+No,Summary,Assignee,Priority,Reporter,Precondition Keys,Data,Action,Expected result,CTF_Start At
+TC-054,Team Page Displays Current User,,Critical,,"1. Application is running
+2. User is authenticated
+3. A project exists and user is on its team page",,Navigate to the project team page,,
+TC-054,,,,,,,Verify Project Team heading is visible,,
+TC-054,,,,,,,Verify current user information (name and email) is displayed,The team page displays the current user's information,
+TC-055,Current User Has Admin Role,,Critical,,"1. Application is running
+2. User is authenticated
+3. A project exists and user is on its team page",,Navigate to the project team page,,
+TC-055,,,,,,,Verify Admin role is displayed for the current user,The current user is displayed with Admin role,
+TC-056,Add Team Member Button Visibility,,Medium,,"1. Application is running
+2. User is authenticated
+3. A project exists and user is on its team page",,Navigate to the project team page,,
+TC-056,,,,,,,Verify the Add team member button is visible,The Add team member button is visible on the team page,

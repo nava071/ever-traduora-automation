@@ -1,0 +1,53 @@
+No,Summary,Assignee,Priority,Reporter,Precondition Keys,Data,Action,Expected result,CTF_Start At
+TC-038,Terms Page Empty State Display,,Critical,,"1. Application is running
+2. User is authenticated
+3. A new project exists with no terms",,Navigate to the project terms page,,
+TC-038,,,,,,,Verify Project terms are empty heading is visible,The terms page displays the empty state message,
+TC-039,New Term Dialog Display,,Critical,,"1. Application is running
+2. User is authenticated
+3. A project exists and user is on its terms page",,Click the New Term button,,
+TC-039,,,,,,,Verify Add a new Term heading is visible,,
+TC-039,,,,,,,Verify New term value input field is visible,,
+TC-039,,,,,,,Verify Context input field is visible,,
+TC-039,,,,,,,Verify Add button is disabled by default,The new term dialog opens with all required fields and Add button is disabled,
+TC-040,Add Term Button Enabled State,,Medium,,"1. Application is running
+2. User is authenticated
+3. A project exists and user is on its terms page",,Click the New Term button,,
+TC-040,,,,,,some.term,Enter in the New term value field,,
+TC-040,,,,,,,Verify the Add button is now enabled,The Add button becomes enabled after entering a term value,
+TC-041,Create New Term and Verify in List,,Critical,,"1. Application is running
+2. User is authenticated
+3. A project exists and user is on its terms page",,Generate a unique term value,,
+TC-041,,,,,,,Click the New Term button,,
+TC-041,,,,,,term.{uuid},Enter in the New term value field,,
+TC-041,,,,,,,Click the Add button,,
+TC-041,,,,,,,Verify the term appears in the terms list,The term is created and appears in the terms list,
+TC-042,Create Term with Context Information,,Critical,,"1. Application is running
+2. User is authenticated
+3. A project exists and user is on its terms page",,Generate a unique term value,,
+TC-042,,,,,,,Click the New Term button,,
+TC-042,,,,,,menu.{uuid},Enter in the New term value field,,
+TC-042,,,,,,Some context text,Enter in the Context field,,
+TC-042,,,,,,,Click the Add button,,
+TC-042,,,,,,,Verify the term appears in the terms list,The term is created with context and appears in the terms list,
+TC-043,Delete Existing Term,,Critical,,"1. Application is running
+2. User is authenticated
+3. A project exists and user is on its terms page",,Generate a unique term value,,
+TC-043,,,,,,,Click the New Term button,,
+TC-043,,,,,,delete.{uuid},Enter in the New term value field,,
+TC-043,,,,,,,Click the Add button to create the term,,
+TC-043,,,,,,,Click the close/delete button on the term row,,
+TC-043,,,,,,,Verify the term is removed from the list,The term is deleted and no longer visible in the terms list,
+TC-044,Term Search Functionality,,Medium,,"1. Application is running
+2. User is authenticated
+3. A project exists and user is on its terms page",,Click the New Term button,,
+TC-044,,,,,,alpha.key,Enter in the New term value field and click Add,,
+TC-044,,,,,,,Click the New Term button again,,
+TC-044,,,,,,beta.key,Enter in the New term value field and click Add,,
+TC-044,,,,,,alpha,Enter in the search field,,
+TC-044,,,,,,,Verify only alpha.key is visible in the list,Only terms matching the search query alpha are displayed,
+TC-045,Cancel New Term Dialog,,Medium,,"1. Application is running
+2. User is authenticated
+3. A project exists and user is on its terms page",,Click the New Term button,,
+TC-045,,,,,,,Click the Cancel button,,
+TC-045,,,,,,,Verify the dialog is closed,The new term dialog is closed,

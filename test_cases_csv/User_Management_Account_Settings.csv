@@ -1,0 +1,30 @@
+No,Summary,Assignee,Priority,Reporter,Precondition Keys,Data,Action,Expected result,CTF_Start At
+TC-018,Navigate to Account Settings from Navigation Menu,,High,,"1. Application is running
+2. User is authenticated",,Open the user menu from navigation bar,,
+TC-018,,,,,,,Click Account Settings menu item,,
+TC-018,,,,,,,Verify URL changes to /user-settings,User is navigated to the Account Settings page at /user-settings,
+TC-019,Account Settings Profile Information Display,,High,,"1. Application is running
+2. User is authenticated",,Navigate to Account Settings page,,
+TC-019,,,,,,,Verify profile heading is visible,,
+TC-019,,,,,,,Verify name input field is visible and contains user name,,
+TC-019,,,,,,,Verify email input field is visible and contains user email,Profile information (name and email) is displayed correctly on the Account Settings page,
+TC-020,Save Changes Button Disabled Without Edits,,Medium,,"1. Application is running
+2. User is authenticated",,Navigate to Account Settings page,,
+TC-020,,,,,,,Verify the Save Changes button is disabled,The Save Changes button is in a disabled state,
+TC-021,Save Changes Button Enabled After Name Edit,,Medium,,"1. Application is running
+2. User is authenticated",,Navigate to Account Settings page,,
+TC-021,,,,,,Updated User,Update the name field,,
+TC-021,,,,,,,Verify the Save Changes button is now enabled,The Save Changes button becomes enabled after the name field is modified,
+TC-022,Change Password Section Display,,Medium,,"1. Application is running
+2. User is authenticated",,Navigate to Account Settings page,,
+TC-022,,,,,,,Verify Change Password heading is visible,,
+TC-022,,,,,,,Verify Current Password input field is visible,,
+TC-022,,,,,,,Verify New Password input field is visible,,
+TC-022,,,,,,,Verify Change Password button is disabled by default,Change Password section is visible with all required fields and button is disabled,
+TC-023,Delete Account Button Visibility,,Low,,"1. Application is running
+2. User is authenticated",,Navigate to Account Settings page,,
+TC-023,,,,,,,Verify the Delete Account button is visible,The Delete Account button is visible on the Account Settings page,
+TC-024,User Menu Logout and Account Settings Options,,Medium,,"1. Application is running
+2. User is authenticated",,Open the user menu from navigation bar,,
+TC-024,,,,,,,Verify logout option is visible,,
+TC-024,,,,,,,Verify account settings option is visible,Both logout and account settings options are visible in the user menu,

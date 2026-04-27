@@ -1,0 +1,45 @@
+No,Summary,Assignee,Priority,Reporter,Precondition Keys,Data,Action,Expected result,CTF_Start At
+TC-046,Labels Page Empty State Display,,Critical,,"1. Application is running
+2. User is authenticated
+3. A new project exists with no labels",,Navigate to the project labels page,,
+TC-046,,,,,,,Verify Project labels are empty heading is visible,The labels page displays the empty state message,
+TC-047,New Label Dialog Display,,Critical,,"1. Application is running
+2. User is authenticated
+3. A project exists and user is on its labels page",,Click the New Label button,,
+TC-047,,,,,,,Verify Create a new Label heading is visible,,
+TC-047,,,,,,,Verify Label name input field is visible,,
+TC-047,,,,,,,Verify Label color input field is visible,,
+TC-047,,,,,,,Verify Preview text is visible,The new label dialog opens with all required fields and preview,
+TC-048,Label Dialog Default Name Value,,Medium,,"1. Application is running
+2. User is authenticated
+3. A project exists and user is on its labels page",,Click the New Label button,,
+TC-048,,,,,,,Verify the default label name is Example label,The label name field is pre-filled with Example label,
+TC-049,Label Dialog Default Color Value,,Medium,,"1. Application is running
+2. User is authenticated
+3. A project exists and user is on its labels page",,Click the New Label button,,
+TC-049,,,,,,,Get the default color value from the Label color input,,
+TC-049,,,,,,,Verify the color value starts with # (valid HEX format),The default color value is a valid HEX color code,
+TC-050,Create New Label and Verify in List,,Critical,,"1. Application is running
+2. User is authenticated
+3. A project exists and user is on its labels page",,Generate a unique label name,,
+TC-050,,,,,,,Click the New Label button,,
+TC-050,,,,,,Label_{uuid},Enter in the Label name field,,
+TC-050,,,,,,,Click the Create button,,
+TC-050,,,,,,,Verify the label appears in the labels list,The label is created and appears in the labels list,
+TC-051,Cancel New Label Dialog,,Medium,,"1. Application is running
+2. User is authenticated
+3. A project exists and user is on its labels page",,Click the New Label button,,
+TC-051,,,,,,,Click the Cancel button,,
+TC-051,,,,,,,Verify the dialog is closed,The new label dialog is closed,
+TC-052,Close New Label Dialog via Close Button,,Medium,,"1. Application is running
+2. User is authenticated
+3. A project exists and user is on its labels page",,Click the New Label button,,
+TC-052,,,,,,,Click the Close button,,
+TC-052,,,,,,,Verify the dialog is closed,The new label dialog is closed,
+TC-053,Randomize Label Color Button Functionality,,Medium,,"1. Application is running
+2. User is authenticated
+3. A project exists and user is on its labels page",,Click the New Label button,,
+TC-053,,,,,,,Get the initial color value from the Label color input,,
+TC-053,,,,,,,Click the randomize color button,,
+TC-053,,,,,,,Get the new color value from the Label color input,,
+TC-053,,,,,,,Verify the color value has changed,The color value changes after clicking the randomize button,

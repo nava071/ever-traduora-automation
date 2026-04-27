@@ -1,0 +1,11 @@
+No,Summary,Assignee,Priority,Reporter,Precondition Keys,Data,Action,Expected result,CTF_Start At
+TC-013,Logout and Session Clearance,,Critical,,"1. Application is running
+2. User is logged in with admin credentials",Admin credentials from environment,Login with valid admin credentials,,
+TC-013,,,,,,,Verify redirect to projects page,,
+TC-013,,,,,,,Click logout via navigation menu,,
+TC-013,,,,,,,Verify redirect to login page,,
+TC-013,,,,,,,Navigate directly to the projects page URL,,
+TC-013,,,,,,,Verify redirect back to login page,"User is logged out, redirected to login page, and protected routes are inaccessible",
+TC-014,Protected Routes Redirect Unauthenticated Users,,Critical,,"1. Application is running
+2. User is not authenticated",,Navigate directly to the /projects page URL,,
+TC-014,,,,,,,Verify redirect to login page,User is redirected to the login page when attempting to access protected routes,

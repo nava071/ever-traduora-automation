@@ -1,0 +1,54 @@
+No,Summary,Assignee,Priority,Reporter,Precondition Keys,Data,Action,Expected result,CTF_Start At
+TC-057,Translations Page Empty Locale State,,Critical,,"1. Application is running
+2. User is authenticated
+3. A project exists with at least one term but no locales",,Navigate to the project translations page,,
+TC-057,,,,,,,Verify Project locales are empty heading is visible,The translations page displays the empty locale state message,
+TC-058,New Locale Dialog Display,,Critical,,"1. Application is running
+2. User is authenticated
+3. A project exists and user is on its translations page",,Click the New locale button,,
+TC-058,,,,,,,Verify Add project locale heading is visible,,
+TC-058,,,,,,,Verify locale search input is visible,,
+TC-058,,,,,,,Verify Add selected button is disabled by default,The new locale dialog opens with search input and Add selected button is disabled,
+TC-059,Select Locale Enables Add Selected Button,,Medium,,"1. Application is running
+2. User is authenticated
+3. A project exists and user is on its translations page",,Click the New locale button,,
+TC-059,,,,,,en_AU,Select locale from the list,,
+TC-059,,,,,,,Verify the Add selected button is now enabled,The Add selected button becomes enabled after selecting a locale,
+TC-060,Add New Locale and Verify in List,,Critical,,"1. Application is running
+2. User is authenticated
+3. A project exists and user is on its translations page",,Click the New locale button,,
+TC-060,,,,,,en_AU,Select locale from the list,,
+TC-060,,,,,,,Click the Add selected button,,
+TC-060,,,,,,,Verify English Australia locale appears in the translations list,The English Australia locale is added and appears in the translations list,
+TC-061,Locale Progress Bar Shows Zero Percent,,Medium,,"1. Application is running
+2. User is authenticated
+3. A project exists and user is on its translations page",,Click the New locale button,,
+TC-061,,,,,,en_AU,Select locale from the list,,
+TC-061,,,,,,,Click the Add selected button,,
+TC-061,,,,,,,Verify the progress bar is visible,,
+TC-061,,,,,,,Verify 0% progress is displayed,The progress bar shows 0% translation progress for the new locale,
+TC-062,Open Translation Editor from Locale,,Critical,,"1. Application is running
+2. User is authenticated
+3. A project exists with at least one term and one locale",,Click the New locale button,,
+TC-062,,,,,,en_AU,Select locale from the list,,
+TC-062,,,,,,,Click the Add selected button,,
+TC-062,,,,,,,Click on the English Australia locale name,,
+TC-062,,,,,,,Wait for navigation to locale-specific translation page,,
+TC-062,,,,,,,Verify term menu.button.save is displayed,,
+TC-062,,,,,,,Verify term context Text for save button is displayed,,
+TC-062,,,,,,,Verify translation input for untranslated term is visible,"The translation editor opens showing the term, its context, and an untranslated input field",
+TC-063,Enter and Save Translation Value,,Critical,,"1. Application is running
+2. User is authenticated
+3. A project exists with at least one term and one locale",,Click the New locale button,,
+TC-063,,,,,,en_AU,Select locale from the list,,
+TC-063,,,,,,,Click the Add selected button,,
+TC-063,,,,,,,Click on the English Australia locale name,,
+TC-063,,,,,,,Wait for navigation to locale-specific translation page,,
+TC-063,,,,,,Save,Enter in the translation input field,,
+TC-063,,,,,,,Press Tab to trigger save,,
+TC-063,,,,,,,Verify the translation input shows Save,The translation value is saved and displayed in the input field,
+TC-064,Cancel New Locale Dialog,,Medium,,"1. Application is running
+2. User is authenticated
+3. A project exists and user is on its translations page",,Click the New locale button,,
+TC-064,,,,,,,Click the Cancel button,,
+TC-064,,,,,,,Verify the dialog is closed,The new locale dialog is closed,

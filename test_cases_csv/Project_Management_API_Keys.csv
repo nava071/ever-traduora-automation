@@ -1,0 +1,13 @@
+No,Summary,Assignee,Priority,Reporter,Precondition Keys,Data,Action,Expected result,CTF_Start At
+TC-065,API Keys Page Empty State Display,,Critical,,"1. Application is running
+2. User is authenticated
+3. A project exists with no API clients",,Navigate to the project API keys page,,
+TC-065,,,,,,,Verify No API clients created yet heading is visible,The API keys page displays the empty state message,
+TC-066,Add API Client Button Visibility,,Critical,,"1. Application is running
+2. User is authenticated
+3. A project exists and user is on its API keys page",,Navigate to the project API keys page,,
+TC-066,,,,,,,Verify the Add API client button is visible,The Add API client button is visible on the API keys page,
+TC-067,API Keys Page Heading Display,,Critical,,"1. Application is running
+2. User is authenticated
+3. A project exists and user is on its API keys page",,Navigate to the project API keys page,,
+TC-067,,,,,,,Verify API Keys heading is visible,The API Keys heading is visible on the API keys page,

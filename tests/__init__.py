@@ -1,0 +1,1 @@
+# Ever Traduora Test Automation

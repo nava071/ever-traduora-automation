@@ -1,0 +1,51 @@
+No,Summary,Assignee,Priority,Reporter,Precondition Keys,Data,Action,Expected result,CTF_Start At
+TC-025,Projects Dashboard Empty State Display,,Critical,,"1. Application is running
+2. User is authenticated",,Navigate to the /projects page,,
+TC-025,,,,,,,Verify Projects heading is visible,,
+TC-025,,,,,,,Verify the page displays either empty state message or projects list,The projects page loads with the Projects heading visible,
+TC-026,New Project Button Visibility,,Critical,,"1. Application is running
+2. User is authenticated",,Navigate to the /projects page,,
+TC-026,,,,,,,Verify the New Project button is visible,The New Project button is visible on the projects page,
+TC-027,Create Project Dialog Display,,Critical,,"1. Application is running
+2. User is authenticated",,Navigate to the /projects page,,
+TC-027,,,,,,,Click the New Project button,,
+TC-027,,,,,,,Verify Create a new project heading is visible,,
+TC-027,,,,,,,Verify Project Name input field is visible,,
+TC-027,,,,,,,Verify Project Description input field is visible,,
+TC-027,,,,,,,Verify Create button is disabled by default,The create project dialog opens with all required fields and Create button is disabled,
+TC-028,Create Project Button Enabled State,,High,,"1. Application is running
+2. User is authenticated",,Navigate to the /projects page,,
+TC-028,,,,,,,Click the New Project button to open dialog,,
+TC-028,,,,,,Test Project,Enter in the Project Name field,,
+TC-028,,,,,,,Verify the Create button is now enabled,The Create button becomes enabled after entering a project name,
+TC-029,Create New Project and Verify in List,,Critical,,"1. Application is running
+2. User is authenticated",,Generate a unique project name,,
+TC-029,,,,,,,Navigate to the /projects page,,
+TC-029,,,,,,,Click the New Project button,,
+TC-029,,,,,,Project_{uuid},Enter in the Project Name field,,
+TC-029,,,,,,Created by automation,Enter in the Project Description field,,
+TC-029,,,,,,,Click the Create button,,
+TC-029,,,,,,,Wait for redirect to projects list,,
+TC-029,,,,,,,Verify the new project appears in the list,Project is created and appears in the projects list with the correct name,
+TC-030,Cancel Create Project Dialog,,Medium,,"1. Application is running
+2. User is authenticated",,Navigate to the /projects page,,
+TC-030,,,,,,,Click the New Project button,,
+TC-030,,,,,,,Verify the dialog is visible,,
+TC-030,,,,,,,Click the Cancel button,,
+TC-030,,,,,,,Verify the dialog is closed,The create project dialog is closed and user returns to projects list,
+TC-031,Project Card Displays Statistics,,Medium,,"1. Application is running
+2. User is authenticated",,Generate a unique project name,,
+TC-031,,,,,,,Navigate to the /projects page,,
+TC-031,,,,,,Stats_{uuid},Create a new project with the unique name,,
+TC-031,,,,,,,Wait for redirect to projects list,,
+TC-031,,,,,,,Locate the project card,,
+TC-031,,,,,,,Verify terms count is visible on the card,,
+TC-031,,,,,,,Verify locales count is visible on the card,Project card displays terms and locales statistics,
+TC-032,Navigate to Translations Page from Project,,Critical,,"1. Application is running
+2. User is authenticated
+3. At least one project exists",,Generate a unique project name,,
+TC-032,,,,,,,Navigate to the /projects page,,
+TC-032,,,,,,Nav_{uuid},Create a new project with the unique name,,
+TC-032,,,,,,,Wait for redirect to projects list,,
+TC-032,,,,,,,Click on the project heading,,
+TC-032,,,,,,,Verify URL matches the translations page pattern,User is navigated to the project's translations page (/projects/{id}/translations),

@@ -1,0 +1,375 @@
+No,Summary,Assignee,Priority,Reporter,Precondition Keys,Data,Action,Expected result,CTF_Start At
+TC-015,Forgot Password Link Visibility,,Medium,,"1. Application is running
+2. User is not authenticated",,Navigate to the login page,,
+TC-015,,,,,,,Verify Forgot your password? link is visible,The Forgot your password? link is visible on the login page,
+TC-016,Forgot Password Link Navigation,,Medium,,"1. Application is running
+2. User is not authenticated",,Navigate to the login page,,
+TC-016,,,,,,,Click the Forgot your password? link,,
+TC-016,,,,,,,Verify URL changes to /forgot-password,User is navigated to the forgot password page,
+TC-017,Navigate to Forgot Password via Page Object,,Medium,,"1. Application is running
+2. User is not authenticated",,Navigate to login page using LoginPage object,,
+TC-017,,,,,,,Click forgot password link using page object method,,
+TC-017,,,,,,,Verify forgot password page email input is visible,Forgot password page loads with email input field visible,
+TC-001,Login Page UI Elements Verification,,High,,"1. Application is running and accessible
+2. User is not authenticated",,Navigate to the login page URL,,
+TC-001,,,,,,,Verify email input field is visible,,
+TC-001,,,,,,,Verify password input field is visible,,
+TC-001,,,,,,,Verify submit button is visible,,
+TC-001,,,,,,Email,Verify email placeholder text displays,,
+TC-001,,,,,,Password,Verify password placeholder text displays,"All login form elements (email input, password input, submit button) are visible with correct placeholder text",
+TC-002,Successful Login with Valid Credentials,,Critical,,"1. Application is running
+2. Valid admin credentials exist in the system",,Navigate to the login page,,
+TC-002,,,,,,Admin email from environment,Enter valid admin email address,,
+TC-002,,,,,,Admin password from environment,Enter valid admin password,,
+TC-002,,,,,,,Click the Sign in button,,
+TC-002,,,,,,,Wait for page navigation to complete,User is successfully logged in and redirected to the /projects page,
+TC-003,Failed Login with Invalid Credentials,,High,,"1. Application is running
+2. User is not authenticated",,Navigate to the login page,,
+TC-003,,,,,,invalid@example.com,Enter invalid email address,,
+TC-003,,,,,,wrongpassword,Enter invalid password,,
+TC-003,,,,,,,Click the Sign in button,User remains on the login page and an error message is displayed,
+TC-004,Login Form Validation with Empty Fields,,Medium,,"1. Application is running
+2. User is not authenticated",,Navigate to the login page,,
+TC-004,,,,,,(empty),Leave email field empty,,
+TC-004,,,,,,(empty),Leave password field empty,,
+TC-004,,,,,,,Click the Sign in button without entering any data,User remains on the login page; form validation prevents submission,
+TC-005,Login Page Renders with Required Fields,,Critical,,"1. Application is running
+2. User is not authenticated",,Navigate to the login page,,
+TC-005,,,,,,,Verify Sign in heading is visible,,
+TC-005,,,,,,,Verify Email address input field is visible,,
+TC-005,,,,,,,Verify Password input field is visible,,
+TC-005,,,,,,,Verify Sign in button is disabled by default,All login page elements are visible and the Sign in button is disabled until form is filled,
+TC-006,Login Button Enabled State After Form Completion,,Medium,,"1. Application is running
+2. User is not authenticated",,Navigate to the login page,,
+TC-006,,,,,,user@example.com,Enter a valid email address in the Email field,,
+TC-006,,,,,,password,Enter a password in the Password field,,
+TC-006,,,,,,,Verify the Sign in button is now enabled,The Sign in button becomes enabled after both email and password fields are filled,
+TC-007,Login Error Message for Invalid Credentials,,Critical,,"1. Application is running
+2. User is not authenticated",,Navigate to the login page,,
+TC-007,,,,,,wrong@example.com,Enter invalid email,,
+TC-007,,,,,,wrongpassword,Enter invalid password,,
+TC-007,,,,,,,Click the Sign in button,,
+TC-007,,,,,,,Verify error message is displayed,"Error message 'Error, unauthorized.' is displayed to the user",
+TC-008,Successful Login Redirects to Projects Page,,Critical,,"1. Application is running
+2. Valid user credentials exist (testuser@example.com)",,Navigate to the login page,,
+TC-008,,,,,,testuser@example.com,Enter valid email,,
+TC-008,,,,,,Password123!,Enter valid password,,
+TC-008,,,,,,,Click the Sign in button,,
+TC-008,,,,,,,Wait for redirect to projects page,,
+TC-008,,,,,,,Verify Projects heading is visible,User is redirected to /projects page and the Projects heading is visible,
+TC-013,Logout and Session Clearance,,Critical,,"1. Application is running
+2. User is logged in with admin credentials",Admin credentials from environment,Login with valid admin credentials,,
+TC-013,,,,,,,Verify redirect to projects page,,
+TC-013,,,,,,,Click logout via navigation menu,,
+TC-013,,,,,,,Verify redirect to login page,,
+TC-013,,,,,,,Navigate directly to the projects page URL,,
+TC-013,,,,,,,Verify redirect back to login page,"User is logged out, redirected to login page, and protected routes are inaccessible",
+TC-014,Protected Routes Redirect Unauthenticated Users,,Critical,,"1. Application is running
+2. User is not authenticated",,Navigate directly to the /projects page URL,,
+TC-014,,,,,,,Verify redirect to login page,User is redirected to the login page when attempting to access protected routes,
+TC-009,Signup Page UI Elements Verification,,Critical,,"1. Application is running
+2. User is not authenticated",,Navigate to the signup page,,
+TC-009,,,,,,,Verify Create an account heading is visible,,
+TC-009,,,,,,,Verify Name input field is visible,,
+TC-009,,,,,,,Verify Email Address input field is visible,,
+TC-009,,,,,,,Verify Password input field is visible,,
+TC-009,,,,,,,Verify Get started button is disabled by default,All signup page elements are visible and the Get started button is disabled until form is filled,
+TC-010,Signup Button Enabled State After Form Completion,,Medium,,"1. Application is running
+2. User is not authenticated",,Navigate to the signup page,,
+TC-010,,,,,,New User,Enter in the Name field,,
+TC-010,,,,,,newuser@example.com,Enter in the Email Address field,,
+TC-010,,,,,,Password123!,Enter in the Password field,,
+TC-010,,,,,,,Verify the Get started button is now enabled,The Get started button becomes enabled after all fields are filled,
+TC-011,Successful Signup Redirects to Projects Page,,Critical,,"1. Application is running
+2. User is not authenticated",,Generate a unique email for signup,,
+TC-011,,,,,,,Navigate to the signup page,,
+TC-011,,,,,,Test User,Enter in the Name field,,
+TC-011,,,,,,user_{uuid}@example.com,Enter unique email in the Email Address field,,
+TC-011,,,,,,Password123!,Enter in the Password field,,
+TC-011,,,,,,,Click the Get started button,,
+TC-011,,,,,,,Wait for redirect to projects page,,
+TC-011,,,,,,,Verify Projects heading is visible,User is redirected to /projects page and the Projects heading is visible,
+TC-012,Navigate to Signup from Login Page,,Medium,,"1. Application is running
+2. User is not authenticated",,Navigate to the login page,,
+TC-012,,,,,,,Click the Sign up link,,
+TC-012,,,,,,,Verify the URL changes to /signup,User is navigated to the signup page,
+TC-065,API Keys Page Empty State Display,,Critical,,"1. Application is running
+2. User is authenticated
+3. A project exists with no API clients",,Navigate to the project API keys page,,
+TC-065,,,,,,,Verify No API clients created yet heading is visible,The API keys page displays the empty state message,
+TC-066,Add API Client Button Visibility,,Critical,,"1. Application is running
+2. User is authenticated
+3. A project exists and user is on its API keys page",,Navigate to the project API keys page,,
+TC-066,,,,,,,Verify the Add API client button is visible,The Add API client button is visible on the API keys page,
+TC-067,API Keys Page Heading Display,,Critical,,"1. Application is running
+2. User is authenticated
+3. A project exists and user is on its API keys page",,Navigate to the project API keys page,,
+TC-067,,,,,,,Verify API Keys heading is visible,The API Keys heading is visible on the API keys page,
+TC-046,Labels Page Empty State Display,,Critical,,"1. Application is running
+2. User is authenticated
+3. A new project exists with no labels",,Navigate to the project labels page,,
+TC-046,,,,,,,Verify Project labels are empty heading is visible,The labels page displays the empty state message,
+TC-047,New Label Dialog Display,,Critical,,"1. Application is running
+2. User is authenticated
+3. A project exists and user is on its labels page",,Click the New Label button,,
+TC-047,,,,,,,Verify Create a new Label heading is visible,,
+TC-047,,,,,,,Verify Label name input field is visible,,
+TC-047,,,,,,,Verify Label color input field is visible,,
+TC-047,,,,,,,Verify Preview text is visible,The new label dialog opens with all required fields and preview,
+TC-048,Label Dialog Default Name Value,,Medium,,"1. Application is running
+2. User is authenticated
+3. A project exists and user is on its labels page",,Click the New Label button,,
+TC-048,,,,,,,Verify the default label name is Example label,The label name field is pre-filled with Example label,
+TC-049,Label Dialog Default Color Value,,Medium,,"1. Application is running
+2. User is authenticated
+3. A project exists and user is on its labels page",,Click the New Label button,,
+TC-049,,,,,,,Get the default color value from the Label color input,,
+TC-049,,,,,,,Verify the color value starts with # (valid HEX format),The default color value is a valid HEX color code,
+TC-050,Create New Label and Verify in List,,Critical,,"1. Application is running
+2. User is authenticated
+3. A project exists and user is on its labels page",,Generate a unique label name,,
+TC-050,,,,,,,Click the New Label button,,
+TC-050,,,,,,Label_{uuid},Enter in the Label name field,,
+TC-050,,,,,,,Click the Create button,,
+TC-050,,,,,,,Verify the label appears in the labels list,The label is created and appears in the labels list,
+TC-051,Cancel New Label Dialog,,Medium,,"1. Application is running
+2. User is authenticated
+3. A project exists and user is on its labels page",,Click the New Label button,,
+TC-051,,,,,,,Click the Cancel button,,
+TC-051,,,,,,,Verify the dialog is closed,The new label dialog is closed,
+TC-052,Close New Label Dialog via Close Button,,Medium,,"1. Application is running
+2. User is authenticated
+3. A project exists and user is on its labels page",,Click the New Label button,,
+TC-052,,,,,,,Click the Close button,,
+TC-052,,,,,,,Verify the dialog is closed,The new label dialog is closed,
+TC-053,Randomize Label Color Button Functionality,,Medium,,"1. Application is running
+2. User is authenticated
+3. A project exists and user is on its labels page",,Click the New Label button,,
+TC-053,,,,,,,Get the initial color value from the Label color input,,
+TC-053,,,,,,,Click the randomize color button,,
+TC-053,,,,,,,Get the new color value from the Label color input,,
+TC-053,,,,,,,Verify the color value has changed,The color value changes after clicking the randomize button,
+TC-025,Projects Dashboard Empty State Display,,Critical,,"1. Application is running
+2. User is authenticated",,Navigate to the /projects page,,
+TC-025,,,,,,,Verify Projects heading is visible,,
+TC-025,,,,,,,Verify the page displays either empty state message or projects list,The projects page loads with the Projects heading visible,
+TC-026,New Project Button Visibility,,Critical,,"1. Application is running
+2. User is authenticated",,Navigate to the /projects page,,
+TC-026,,,,,,,Verify the New Project button is visible,The New Project button is visible on the projects page,
+TC-027,Create Project Dialog Display,,Critical,,"1. Application is running
+2. User is authenticated",,Navigate to the /projects page,,
+TC-027,,,,,,,Click the New Project button,,
+TC-027,,,,,,,Verify Create a new project heading is visible,,
+TC-027,,,,,,,Verify Project Name input field is visible,,
+TC-027,,,,,,,Verify Project Description input field is visible,,
+TC-027,,,,,,,Verify Create button is disabled by default,The create project dialog opens with all required fields and Create button is disabled,
+TC-028,Create Project Button Enabled State,,High,,"1. Application is running
+2. User is authenticated",,Navigate to the /projects page,,
+TC-028,,,,,,,Click the New Project button to open dialog,,
+TC-028,,,,,,Test Project,Enter in the Project Name field,,
+TC-028,,,,,,,Verify the Create button is now enabled,The Create button becomes enabled after entering a project name,
+TC-029,Create New Project and Verify in List,,Critical,,"1. Application is running
+2. User is authenticated",,Generate a unique project name,,
+TC-029,,,,,,,Navigate to the /projects page,,
+TC-029,,,,,,,Click the New Project button,,
+TC-029,,,,,,Project_{uuid},Enter in the Project Name field,,
+TC-029,,,,,,Created by automation,Enter in the Project Description field,,
+TC-029,,,,,,,Click the Create button,,
+TC-029,,,,,,,Wait for redirect to projects list,,
+TC-029,,,,,,,Verify the new project appears in the list,Project is created and appears in the projects list with the correct name,
+TC-030,Cancel Create Project Dialog,,Medium,,"1. Application is running
+2. User is authenticated",,Navigate to the /projects page,,
+TC-030,,,,,,,Click the New Project button,,
+TC-030,,,,,,,Verify the dialog is visible,,
+TC-030,,,,,,,Click the Cancel button,,
+TC-030,,,,,,,Verify the dialog is closed,The create project dialog is closed and user returns to projects list,
+TC-031,Project Card Displays Statistics,,Medium,,"1. Application is running
+2. User is authenticated",,Generate a unique project name,,
+TC-031,,,,,,,Navigate to the /projects page,,
+TC-031,,,,,,Stats_{uuid},Create a new project with the unique name,,
+TC-031,,,,,,,Wait for redirect to projects list,,
+TC-031,,,,,,,Locate the project card,,
+TC-031,,,,,,,Verify terms count is visible on the card,,
+TC-031,,,,,,,Verify locales count is visible on the card,Project card displays terms and locales statistics,
+TC-032,Navigate to Translations Page from Project,,Critical,,"1. Application is running
+2. User is authenticated
+3. At least one project exists",,Generate a unique project name,,
+TC-032,,,,,,,Navigate to the /projects page,,
+TC-032,,,,,,Nav_{uuid},Create a new project with the unique name,,
+TC-032,,,,,,,Wait for redirect to projects list,,
+TC-032,,,,,,,Click on the project heading,,
+TC-032,,,,,,,Verify URL matches the translations page pattern,User is navigated to the project's translations page (/projects/{id}/translations),
+TC-033,Project Settings Page Displays Project Details,,Critical,,"1. Application is running
+2. User is authenticated
+3. A project exists and user is on its settings page",,Navigate to the project settings page,,
+TC-033,,,,,,,Verify Project Settings heading is visible,,
+TC-033,,,,,,Settings_{uuid},Verify Project Name input has the correct value,,
+TC-033,,,,,,Original description,Verify Project Description input has the correct value,Settings page displays the correct project name and description,
+TC-034,Project Settings Displays Plan Information,,Medium,,"1. Application is running
+2. User is authenticated
+3. A project exists and user is on its settings page",,Navigate to the project settings page,,
+TC-034,,,,,,,Verify Plan name: Open source text is displayed,The plan name Open source is displayed on the settings page,
+TC-035,Save Project Name Changes,,Critical,,"1. Application is running
+2. User is authenticated
+3. A project exists and user is on its settings page",,Navigate to the project settings page,,
+TC-035,,,,,,,Generate a new unique project name,,
+TC-035,,,,,,Renamed_{uuid},Update the Project Name input with the new name,,
+TC-035,,,,,,,Click the Save changes button,,
+TC-035,,,,,,,Verify the Project Name input shows the new value,The project name is updated and saved successfully,
+TC-036,Cancel Button Reverts Project Name Changes,,Medium,,"1. Application is running
+2. User is authenticated
+3. A project exists and user is on its settings page",,Navigate to the project settings page,,
+TC-036,,,,,,Should Not Save,Update the Project Name to temporary value,,
+TC-036,,,,,,,Click the Cancel button,,
+TC-036,,,,,,,Verify the Project Name input reverts to the original value,The project name reverts to its original value after clicking Cancel,
+TC-037,Delete Project Button Visibility,,Critical,,"1. Application is running
+2. User is authenticated
+3. A project exists and user is on its settings page",,Navigate to the project settings page,,
+TC-037,,,,,,,Verify the Delete project button is visible,The Delete project button is visible on the settings page,
+TC-054,Team Page Displays Current User,,Critical,,"1. Application is running
+2. User is authenticated
+3. A project exists and user is on its team page",,Navigate to the project team page,,
+TC-054,,,,,,,Verify Project Team heading is visible,,
+TC-054,,,,,,,Verify current user information (name and email) is displayed,The team page displays the current user's information,
+TC-055,Current User Has Admin Role,,Critical,,"1. Application is running
+2. User is authenticated
+3. A project exists and user is on its team page",,Navigate to the project team page,,
+TC-055,,,,,,,Verify Admin role is displayed for the current user,The current user is displayed with Admin role,
+TC-056,Add Team Member Button Visibility,,Medium,,"1. Application is running
+2. User is authenticated
+3. A project exists and user is on its team page",,Navigate to the project team page,,
+TC-056,,,,,,,Verify the Add team member button is visible,The Add team member button is visible on the team page,
+TC-038,Terms Page Empty State Display,,Critical,,"1. Application is running
+2. User is authenticated
+3. A new project exists with no terms",,Navigate to the project terms page,,
+TC-038,,,,,,,Verify Project terms are empty heading is visible,The terms page displays the empty state message,
+TC-039,New Term Dialog Display,,Critical,,"1. Application is running
+2. User is authenticated
+3. A project exists and user is on its terms page",,Click the New Term button,,
+TC-039,,,,,,,Verify Add a new Term heading is visible,,
+TC-039,,,,,,,Verify New term value input field is visible,,
+TC-039,,,,,,,Verify Context input field is visible,,
+TC-039,,,,,,,Verify Add button is disabled by default,The new term dialog opens with all required fields and Add button is disabled,
+TC-040,Add Term Button Enabled State,,Medium,,"1. Application is running
+2. User is authenticated
+3. A project exists and user is on its terms page",,Click the New Term button,,
+TC-040,,,,,,some.term,Enter in the New term value field,,
+TC-040,,,,,,,Verify the Add button is now enabled,The Add button becomes enabled after entering a term value,
+TC-041,Create New Term and Verify in List,,Critical,,"1. Application is running
+2. User is authenticated
+3. A project exists and user is on its terms page",,Generate a unique term value,,
+TC-041,,,,,,,Click the New Term button,,
+TC-041,,,,,,term.{uuid},Enter in the New term value field,,
+TC-041,,,,,,,Click the Add button,,
+TC-041,,,,,,,Verify the term appears in the terms list,The term is created and appears in the terms list,
+TC-042,Create Term with Context Information,,Critical,,"1. Application is running
+2. User is authenticated
+3. A project exists and user is on its terms page",,Generate a unique term value,,
+TC-042,,,,,,,Click the New Term button,,
+TC-042,,,,,,menu.{uuid},Enter in the New term value field,,
+TC-042,,,,,,Some context text,Enter in the Context field,,
+TC-042,,,,,,,Click the Add button,,
+TC-042,,,,,,,Verify the term appears in the terms list,The term is created with context and appears in the terms list,
+TC-043,Delete Existing Term,,Critical,,"1. Application is running
+2. User is authenticated
+3. A project exists and user is on its terms page",,Generate a unique term value,,
+TC-043,,,,,,,Click the New Term button,,
+TC-043,,,,,,delete.{uuid},Enter in the New term value field,,
+TC-043,,,,,,,Click the Add button to create the term,,
+TC-043,,,,,,,Click the close/delete button on the term row,,
+TC-043,,,,,,,Verify the term is removed from the list,The term is deleted and no longer visible in the terms list,
+TC-044,Term Search Functionality,,Medium,,"1. Application is running
+2. User is authenticated
+3. A project exists and user is on its terms page",,Click the New Term button,,
+TC-044,,,,,,alpha.key,Enter in the New term value field and click Add,,
+TC-044,,,,,,,Click the New Term button again,,
+TC-044,,,,,,beta.key,Enter in the New term value field and click Add,,
+TC-044,,,,,,alpha,Enter in the search field,,
+TC-044,,,,,,,Verify only alpha.key is visible in the list,Only terms matching the search query alpha are displayed,
+TC-045,Cancel New Term Dialog,,Medium,,"1. Application is running
+2. User is authenticated
+3. A project exists and user is on its terms page",,Click the New Term button,,
+TC-045,,,,,,,Click the Cancel button,,
+TC-045,,,,,,,Verify the dialog is closed,The new term dialog is closed,
+TC-057,Translations Page Empty Locale State,,Critical,,"1. Application is running
+2. User is authenticated
+3. A project exists with at least one term but no locales",,Navigate to the project translations page,,
+TC-057,,,,,,,Verify Project locales are empty heading is visible,The translations page displays the empty locale state message,
+TC-058,New Locale Dialog Display,,Critical,,"1. Application is running
+2. User is authenticated
+3. A project exists and user is on its translations page",,Click the New locale button,,
+TC-058,,,,,,,Verify Add project locale heading is visible,,
+TC-058,,,,,,,Verify locale search input is visible,,
+TC-058,,,,,,,Verify Add selected button is disabled by default,The new locale dialog opens with search input and Add selected button is disabled,
+TC-059,Select Locale Enables Add Selected Button,,Medium,,"1. Application is running
+2. User is authenticated
+3. A project exists and user is on its translations page",,Click the New locale button,,
+TC-059,,,,,,en_AU,Select locale from the list,,
+TC-059,,,,,,,Verify the Add selected button is now enabled,The Add selected button becomes enabled after selecting a locale,
+TC-060,Add New Locale and Verify in List,,Critical,,"1. Application is running
+2. User is authenticated
+3. A project exists and user is on its translations page",,Click the New locale button,,
+TC-060,,,,,,en_AU,Select locale from the list,,
+TC-060,,,,,,,Click the Add selected button,,
+TC-060,,,,,,,Verify English Australia locale appears in the translations list,The English Australia locale is added and appears in the translations list,
+TC-061,Locale Progress Bar Shows Zero Percent,,Medium,,"1. Application is running
+2. User is authenticated
+3. A project exists and user is on its translations page",,Click the New locale button,,
+TC-061,,,,,,en_AU,Select locale from the list,,
+TC-061,,,,,,,Click the Add selected button,,
+TC-061,,,,,,,Verify the progress bar is visible,,
+TC-061,,,,,,,Verify 0% progress is displayed,The progress bar shows 0% translation progress for the new locale,
+TC-062,Open Translation Editor from Locale,,Critical,,"1. Application is running
+2. User is authenticated
+3. A project exists with at least one term and one locale",,Click the New locale button,,
+TC-062,,,,,,en_AU,Select locale from the list,,
+TC-062,,,,,,,Click the Add selected button,,
+TC-062,,,,,,,Click on the English Australia locale name,,
+TC-062,,,,,,,Wait for navigation to locale-specific translation page,,
+TC-062,,,,,,,Verify term menu.button.save is displayed,,
+TC-062,,,,,,,Verify term context Text for save button is displayed,,
+TC-062,,,,,,,Verify translation input for untranslated term is visible,"The translation editor opens showing the term, its context, and an untranslated input field",
+TC-063,Enter and Save Translation Value,,Critical,,"1. Application is running
+2. User is authenticated
+3. A project exists with at least one term and one locale",,Click the New locale button,,
+TC-063,,,,,,en_AU,Select locale from the list,,
+TC-063,,,,,,,Click the Add selected button,,
+TC-063,,,,,,,Click on the English Australia locale name,,
+TC-063,,,,,,,Wait for navigation to locale-specific translation page,,
+TC-063,,,,,,Save,Enter in the translation input field,,
+TC-063,,,,,,,Press Tab to trigger save,,
+TC-063,,,,,,,Verify the translation input shows Save,The translation value is saved and displayed in the input field,
+TC-064,Cancel New Locale Dialog,,Medium,,"1. Application is running
+2. User is authenticated
+3. A project exists and user is on its translations page",,Click the New locale button,,
+TC-064,,,,,,,Click the Cancel button,,
+TC-064,,,,,,,Verify the dialog is closed,The new locale dialog is closed,
+TC-018,Navigate to Account Settings from Navigation Menu,,High,,"1. Application is running
+2. User is authenticated",,Open the user menu from navigation bar,,
+TC-018,,,,,,,Click Account Settings menu item,,
+TC-018,,,,,,,Verify URL changes to /user-settings,User is navigated to the Account Settings page at /user-settings,
+TC-019,Account Settings Profile Information Display,,High,,"1. Application is running
+2. User is authenticated",,Navigate to Account Settings page,,
+TC-019,,,,,,,Verify profile heading is visible,,
+TC-019,,,,,,,Verify name input field is visible and contains user name,,
+TC-019,,,,,,,Verify email input field is visible and contains user email,Profile information (name and email) is displayed correctly on the Account Settings page,
+TC-020,Save Changes Button Disabled Without Edits,,Medium,,"1. Application is running
+2. User is authenticated",,Navigate to Account Settings page,,
+TC-020,,,,,,,Verify the Save Changes button is disabled,The Save Changes button is in a disabled state,
+TC-021,Save Changes Button Enabled After Name Edit,,Medium,,"1. Application is running
+2. User is authenticated",,Navigate to Account Settings page,,
+TC-021,,,,,,Updated User,Update the name field,,
+TC-021,,,,,,,Verify the Save Changes button is now enabled,The Save Changes button becomes enabled after the name field is modified,
+TC-022,Change Password Section Display,,Medium,,"1. Application is running
+2. User is authenticated",,Navigate to Account Settings page,,
+TC-022,,,,,,,Verify Change Password heading is visible,,
+TC-022,,,,,,,Verify Current Password input field is visible,,
+TC-022,,,,,,,Verify New Password input field is visible,,
+TC-022,,,,,,,Verify Change Password button is disabled by default,Change Password section is visible with all required fields and button is disabled,
+TC-023,Delete Account Button Visibility,,Low,,"1. Application is running
+2. User is authenticated",,Navigate to Account Settings page,,
+TC-023,,,,,,,Verify the Delete Account button is visible,The Delete Account button is visible on the Account Settings page,
+TC-024,User Menu Logout and Account Settings Options,,Medium,,"1. Application is running
+2. User is authenticated",,Open the user menu from navigation bar,,
+TC-024,,,,,,,Verify logout option is visible,,
+TC-024,,,,,,,Verify account settings option is visible,Both logout and account settings options are visible in the user menu,

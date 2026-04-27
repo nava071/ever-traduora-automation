@@ -1,0 +1,48 @@
+No,Summary,Assignee,Priority,Reporter,Precondition Keys,Data,Action,Expected result,CTF_Start At
+TC-001,Login Page UI Elements Verification,,High,,"1. Application is running and accessible
+2. User is not authenticated",,Navigate to the login page URL,,
+TC-001,,,,,,,Verify email input field is visible,,
+TC-001,,,,,,,Verify password input field is visible,,
+TC-001,,,,,,,Verify submit button is visible,,
+TC-001,,,,,,Email,Verify email placeholder text displays,,
+TC-001,,,,,,Password,Verify password placeholder text displays,"All login form elements (email input, password input, submit button) are visible with correct placeholder text",
+TC-002,Successful Login with Valid Credentials,,Critical,,"1. Application is running
+2. Valid admin credentials exist in the system",,Navigate to the login page,,
+TC-002,,,,,,Admin email from environment,Enter valid admin email address,,
+TC-002,,,,,,Admin password from environment,Enter valid admin password,,
+TC-002,,,,,,,Click the Sign in button,,
+TC-002,,,,,,,Wait for page navigation to complete,User is successfully logged in and redirected to the /projects page,
+TC-003,Failed Login with Invalid Credentials,,High,,"1. Application is running
+2. User is not authenticated",,Navigate to the login page,,
+TC-003,,,,,,invalid@example.com,Enter invalid email address,,
+TC-003,,,,,,wrongpassword,Enter invalid password,,
+TC-003,,,,,,,Click the Sign in button,User remains on the login page and an error message is displayed,
+TC-004,Login Form Validation with Empty Fields,,Medium,,"1. Application is running
+2. User is not authenticated",,Navigate to the login page,,
+TC-004,,,,,,(empty),Leave email field empty,,
+TC-004,,,,,,(empty),Leave password field empty,,
+TC-004,,,,,,,Click the Sign in button without entering any data,User remains on the login page; form validation prevents submission,
+TC-005,Login Page Renders with Required Fields,,Critical,,"1. Application is running
+2. User is not authenticated",,Navigate to the login page,,
+TC-005,,,,,,,Verify Sign in heading is visible,,
+TC-005,,,,,,,Verify Email address input field is visible,,
+TC-005,,,,,,,Verify Password input field is visible,,
+TC-005,,,,,,,Verify Sign in button is disabled by default,All login page elements are visible and the Sign in button is disabled until form is filled,
+TC-006,Login Button Enabled State After Form Completion,,Medium,,"1. Application is running
+2. User is not authenticated",,Navigate to the login page,,
+TC-006,,,,,,user@example.com,Enter a valid email address in the Email field,,
+TC-006,,,,,,password,Enter a password in the Password field,,
+TC-006,,,,,,,Verify the Sign in button is now enabled,The Sign in button becomes enabled after both email and password fields are filled,
+TC-007,Login Error Message for Invalid Credentials,,Critical,,"1. Application is running
+2. User is not authenticated",,Navigate to the login page,,
+TC-007,,,,,,wrong@example.com,Enter invalid email,,
+TC-007,,,,,,wrongpassword,Enter invalid password,,
+TC-007,,,,,,,Click the Sign in button,,
+TC-007,,,,,,,Verify error message is displayed,"Error message 'Error, unauthorized.' is displayed to the user",
+TC-008,Successful Login Redirects to Projects Page,,Critical,,"1. Application is running
+2. Valid user credentials exist (testuser@example.com)",,Navigate to the login page,,
+TC-008,,,,,,testuser@example.com,Enter valid email,,
+TC-008,,,,,,Password123!,Enter valid password,,
+TC-008,,,,,,,Click the Sign in button,,
+TC-008,,,,,,,Wait for redirect to projects page,,
+TC-008,,,,,,,Verify Projects heading is visible,User is redirected to /projects page and the Projects heading is visible,
